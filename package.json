@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "pdfkit": "^0.17.1",
+    "vite": "^7.1.2"
+  }
+}
